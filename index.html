@@ -1,0 +1,18 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover">
+<meta name="robots" content="noindex,nofollow,noarchive"><meta name="referrer" content="no-referrer"><meta name="theme-color" content="#142020">
+<title>Loft 303 · A 360° study</title><link rel="icon" href="data:,">
+<style>
+*{box-sizing:border-box}body{margin:0;background:#131d1e;color:#f9f6ef;font:16px/1.5 -apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif;min-height:100svh;display:grid;place-items:center}
+main{width:min(1150px,91vw,calc((100svh - 175px)*1.78));padding:16px 0}header,footer,.name,button{display:flex;align-items:center;gap:14px}header,footer{justify-content:space-between}header{margin-bottom:18px}footer{margin-top:18px}.name{font:32px Georgia,serif;letter-spacing:-.035em}.name svg{height:42px;width:33px}small{font-size:12px;letter-spacing:.15em;font-weight:500;text-transform:uppercase;color:#dfd8c9}.screen{position:relative;width:100%;aspect-ratio:16/9;overflow:hidden;background:#1b2a2c;border-radius:9px;box-shadow:0 10px 60px #0003}
+video{width:100%;height:100%;display:block}button{cursor:pointer;border:0;border-radius:40px;min-height:48px;padding:0 24px;background:#f3e9d7;color:#182625;font:600 16px -apple-system,BlinkMacSystemFont,Arial,sans-serif;justify-content:center}button:disabled{opacity:.45}button:hover{background:white}button:focus-visible{outline:3px solid #fdab52;outline-offset:4px}
+#msg{position:absolute;inset:0;display:grid;place-items:center;text-align:center;padding:26px;font:26px/1.4 Georgia,serif}.fine{color:#d0d5d1;font-size:14px;line-height:1.45}h1{font:normal 31px Georgia;letter-spacing:-.025em;margin:0 0 5px}#showcase{position:fixed;inset:0;background:#152324;width:100%;height:100%;z-index:4}iframe{border:0;width:100%;height:100%;display:block}#return{position:absolute;z-index:6;left:clamp(20px,3.35vw,65px);top:max(95px,calc(env(safe-area-inset-top) + 80px));background:#162322bd;backdrop-filter:blur(8px);color:white;min-height:39px;font-size:14px;border:1px solid #fff5;padding:0 16px}
+[hidden]{display:none!important}
+@media(max-width:760px),(max-height:555px){main{width:94vw}.name{font-size:25px;gap:8px}.name svg{width:24px;height:30px}small{font-size:10px;letter-spacing:.07em}header{margin-bottom:14px}.screen{border-radius:5px}footer{align-items:stretch;flex-direction:column}footer button{width:100%}#msg{font-size:20px}h1{font-size:25px}#return{top:max(72px,calc(env(safe-area-inset-top) + 53px))}}
+@media(max-height:460px) and (orientation:landscape){header,.fine,h1{display:none}main{display:flex;align-items:center;gap:16px;padding:0}.screen{width:min(72vw,161vh)}footer{margin:0;flex:1}button{font-size:14px;padding:0 14px}#return{top:56px}}
+</style></head>
+<body><main id="home"><header><div class="name"><svg viewBox="0 0 36 44" stroke="currentColor" stroke-width="1.5" fill="none"><path d="M2 41V13L23 3v38H2m10 0V20L34 9v32H23M7 41V16L18 11v30m11-25v25"/></svg>Loft 303</div><small>Design preview &nbsp; / &nbsp; 30 sec</small></header>
+<div class="screen"><video playsinline preload="auto" controls aria-label="30-second illustrated walkthrough" hidden></video><div id="msg" role="status">Opening the preview…</div></div>
+<footer><div><h1 id="title">An interactive loft study</h1><div class="fine">AI reconstruction for review. Layout, furnishings and views are approximate.</div></div><button id="enter" disabled>Explore in 360°</button></footer></main>
+<div id="showcase" hidden><iframe title="Interactive loft visualization" allow="fullscreen; gyroscope; accelerometer" allowfullscreen></iframe><button id="return">Back to film</button></div>
+<script src="player.js"></script></body></html>
